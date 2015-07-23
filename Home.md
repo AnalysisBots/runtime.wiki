@@ -1,11 +1,11 @@
-Necessary pieces to build:
+# Necessary pieces to build:
 * Varieties of useful bots
 * Sign up procedure google form and interface to read results
 * Component to pull the project (simple version)
 * Component to notify the project (simple version)
 
 
-Sign up procedure: 
+## Sign up procedure: 
  1. Project member of project P creates a project wiki page W that specifies how the project wants to use analysis bots. This page has a specific format (described below).
  2. P fills out a web form F to tell the analysis bots runtime the wiki page W (e.g., via google form).
 
