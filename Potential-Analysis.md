@@ -1,4 +1,4 @@
-Initial bots to implement:
+# Initial bots to implement:
 - spell check
   - work on HEAD of one branch of project 
   - limited to `README.md` to begin with
