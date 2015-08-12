@@ -1,6 +1,6 @@
 # Initial bots to implement:
 - spell check
-  - work on HEAD of one branch of project 
+  - work on HEAD of master branch of project 
   - limited to `README.md` to begin with
   - submit pull requests
   - very simple
