@@ -28,7 +28,7 @@ This captures some preliminary ideas regarding:
  - withdraw permission of bot whose performance is unsatisfactory (ie. project withdraw from a bot, complains from the community or bad feedback in terms of pull request acceptance rates)
  - cloning signed up projects (change remote to the forked repository as necessary)
 
-## Reasons for the design draft below
+## Reasons for this design
 - We don't want to clone the same project multiple times
 - We want to separate the changes and actions of each bot so people can distinguish between the changes though the commit author. We also want it so the performance of one bot will not influence the perception of other bots.
 - The cloned repository and information about feedback, permission, sign up, etc. will be accessible through a common data-store possibly managed by the Fetcher/Admin bot
