@@ -1,5 +1,10 @@
 # Bot Accounts
-This captures some preliminary ideas regarding:
+
+For now, all bots will act under the same account for simplicity and to avoid the hassle of creating an account for each bot.
+
+------------------------
+
+The following captures some ideas that might be applicable in the future regarding:
 
 - the responsibilities of different bot accounts (and bot)
 - how the accounts (and bots) should work together
