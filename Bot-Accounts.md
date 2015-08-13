@@ -1,10 +1,10 @@
 # Bot Accounts
 
-For now, all bots will act under the same account for simplicity and to avoid the hassle of creating an account for each bot.
+**For now, all bots will act under the same account for simplicity and to avoid the hassle of creating an account for each bot added.**
 
 ------------------------
 
-The following captures some ideas that might be applicable in the future regarding:
+The following captures some ideas that might be useful in the future regarding:
 
 - the responsibilities of different bot accounts (and bot)
 - how the accounts (and bots) should work together
@@ -25,7 +25,7 @@ The following captures some ideas that might be applicable in the future regardi
  - create issues, comment on issues, etc.
 
 ## The Fetcher/Admin Bot Account
-- has permission to fork repositories to the organization
+- has permission to fork repositories to the AnalysisBots organization
 - has permission to add/remove permissions of the individual bot accounts
 - The bot is responsible for:
  - handling requests of a bot to fork project
