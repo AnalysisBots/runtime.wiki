@@ -31,6 +31,7 @@ Spell Check | Find spelling mistakes in repos (master or current div branch | Su
 Stylist | Check for bad coding style against style guides (similar to Pylint) | Submit PR to convert to better style or issues with details on where the style is bad
 Update Deprecated | Update the use of deprecated API | Submit PR or Issue
 Suggest Libraries | Suggest libraries to replace code that do the same thing | Email to owner or whoever committed that code
+Suggest Library Upgrades | Suggest the adoption of new versions of currently used libraries | Email to owner 
 UML Extractor | Extract UML from code | Put the UML into GitHub wiki for the repo
 Module Extractor | Extract reusable major components into its own repo | Email to owner with Extracted module
 Style Extractor | Analyse current master branch to extract coding style that's been followed (e.g. naming conventions) | Put that into the project wiki
